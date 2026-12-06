@@ -33,8 +33,8 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 <!-- CONTRIB:START -->
 <p>
   <img src="https://img.shields.io/badge/pull_requests-161-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/merged-113-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/in_review-29-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/merged-114-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/in_review-28-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/projects-45-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" />
 </p>
 
@@ -42,6 +42,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 
 | Project | Pull request |
 |:--|:--|
+| **[`sktime/skpro`](https://github.com/sktime/skpro)**<br/><sub>sktime skpro · probabilistic regression</sub> | [#1283](https://github.com/sktime/skpro/pull/1283) [BUG] fix `AUCalibration` comparing cdf ranks to row positions instead of cdf values to ranks |
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#698](https://github.com/traceopt-ai/traceml/pull/698) Scale GiB deltas in compare text to the unit that fits |
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#693](https://github.com/traceopt-ai/traceml/pull/693) Detect method calls on expressions in the code manifest |
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#679](https://github.com/traceopt-ai/traceml/pull/679) Expand ~ in logs_dir from traceml.yaml, env and --logs-dir= |
@@ -159,7 +160,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 ### In review
 
 <details>
-<summary><b>29 open pull requests across 26 projects</b> — click to expand</summary>
+<summary><b>28 open pull requests across 25 projects</b> — click to expand</summary>
 
 **[`ohcnetwork/care`](https://github.com/ohcnetwork/care)** · <sub>CARE · hospital & patient management (Django)</sub>
 - [#3772](https://github.com/ohcnetwork/care/pull/3772) Fix availability exception overlap check for existing slots
@@ -223,9 +224,6 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 
 **[`SimplexLab/TorchJD`](https://github.com/SimplexLab/TorchJD)** · <sub>TorchJD · Jacobian descent for PyTorch</sub>
 - [#850](https://github.com/SimplexLab/TorchJD/pull/850) fix(autojac): Check row count when accumulating jacs
-
-**[`sktime/skpro`](https://github.com/sktime/skpro)** · <sub>sktime skpro · probabilistic regression</sub>
-- [#1283](https://github.com/sktime/skpro/pull/1283) [BUG] fix `AUCalibration` comparing cdf ranks to row positions instead of cdf values to ranks
 
 **[`stdlib-js/stdlib`](https://github.com/stdlib-js/stdlib)** · <sub>stdlib-js/stdlib</sub>
 - [#15781](https://github.com/stdlib-js/stdlib/pull/15781) fix: return MGF for number of failures in `stats/base/dists/geometric/mgf`
