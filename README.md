@@ -33,8 +33,8 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 <!-- CONTRIB:START -->
 <p>
   <img src="https://img.shields.io/badge/pull_requests-161-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/merged-114-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/in_review-28-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/merged-115-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/in_review-27-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/projects-45-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" />
 </p>
 
@@ -46,6 +46,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#698](https://github.com/traceopt-ai/traceml/pull/698) Scale GiB deltas in compare text to the unit that fits |
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#693](https://github.com/traceopt-ai/traceml/pull/693) Detect method calls on expressions in the code manifest |
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#679](https://github.com/traceopt-ai/traceml/pull/679) Expand ~ in logs_dir from traceml.yaml, env and --logs-dir= |
+| **[`openfoodfacts/open-prices`](https://github.com/openfoodfacts/open-prices)**<br/><sub>Open Food Facts · Open Prices (Django)</sub> | [#1600](https://github.com/openfoodfacts/open-prices/pull/1600) fix(Proofs): API: upload: return a 400 instead of a 500 when the image is invalid |
 | **[`ruxailab/RUXAILAB`](https://github.com/ruxailab/RUXAILAB)**<br/><sub>RUXAILAB · usability testing platform</sub> | [#2678](https://github.com/ruxailab/RUXAILAB/pull/2678) fix(dashboard): sort and describe accessibility studies in Active Studies Overview |
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#666](https://github.com/traceopt-ai/traceml/pull/666) Point the re-rendered card footer at the run's own artifacts |
 | **[`kiwix/kiwix-android`](https://github.com/kiwix/kiwix-android)**<br/><sub>Kiwix · offline Wikipedia (Android)</sub> | [#5315](https://github.com/kiwix/kiwix-android/pull/5315) #5282 Uppercase buttons, dialogs and snackbars with the app locale |
@@ -160,7 +161,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 ### In review
 
 <details>
-<summary><b>28 open pull requests across 25 projects</b> — click to expand</summary>
+<summary><b>27 open pull requests across 24 projects</b> — click to expand</summary>
 
 **[`ohcnetwork/care`](https://github.com/ohcnetwork/care)** · <sub>CARE · hospital & patient management (Django)</sub>
 - [#3772](https://github.com/ohcnetwork/care/pull/3772) Fix availability exception overlap check for existing slots
@@ -212,9 +213,6 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 
 **[`omegaup/omegaup`](https://github.com/omegaup/omegaup)** · <sub>omegaUp · competitive programming platform</sub>
 - [#10490](https://github.com/omegaup/omegaup/pull/10490) fix: show feedback gutter + button only when comments can be added
-
-**[`openfoodfacts/open-prices`](https://github.com/openfoodfacts/open-prices)** · <sub>Open Food Facts · Open Prices (Django)</sub>
-- [#1600](https://github.com/openfoodfacts/open-prices/pull/1600) fix(Proofs): API: upload: return a 400 instead of a 500 when the image is invalid
 
 **[`OpenMS/pyopenms_viz`](https://github.com/OpenMS/pyopenms_viz)** · <sub>OpenMS · pyopenms_viz (mass-spec plotting)</sub>
 - [#183](https://github.com/OpenMS/pyopenms_viz/pull/183) Let pyopenms_viz import without matplotlib or Pillow
