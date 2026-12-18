@@ -32,10 +32,10 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 
 <!-- CONTRIB:START -->
 <p>
-  <img src="https://img.shields.io/badge/pull_requests-161-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/merged-116-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/pull_requests-169-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/merged-124-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/in_review-22-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/projects-45-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" />
+  <img src="https://img.shields.io/badge/projects-46-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" />
 </p>
 
 ### Merged upstream
@@ -158,6 +158,14 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 | **[`The-OpenROAD-Project/OpenROAD`](https://github.com/The-OpenROAD-Project/OpenROAD)**<br/><sub>OpenROAD · open-source RTL-to-GDS EDA</sub> | [#11410](https://github.com/The-OpenROAD-Project/OpenROAD/pull/11410) odb: keep LEF SPACING on OBS POLYGON geometry |
 | **[`ankidroid/Anki-Android`](https://github.com/ankidroid/Anki-Android)**<br/><sub>AnkiDroid · spaced-repetition Android app</sub> | [#21374](https://github.com/ankidroid/Anki-Android/pull/21374) fix(filtered-deck): preserve error message for InvalidSearchException |
 | **[`TeamAmaze/AmazeFileManager`](https://github.com/TeamAmaze/AmazeFileManager)**<br/><sub>Amaze File Manager · Android</sub> | [#4669](https://github.com/TeamAmaze/AmazeFileManager/pull/4669) Notify user when renaming a file/folder to its original name |
+| **[`VicinVro/backend`](https://github.com/VicinVro/backend)**<br/><sub>VicinVro/backend</sub> | [#10](https://github.com/VicinVro/backend/pull/10) Dev |
+| **[`VicinVro/backend`](https://github.com/VicinVro/backend)**<br/><sub>VicinVro/backend</sub> | [#9](https://github.com/VicinVro/backend/pull/9) Dev |
+| **[`VicinVro/backend`](https://github.com/VicinVro/backend)**<br/><sub>VicinVro/backend</sub> | [#8](https://github.com/VicinVro/backend/pull/8) Github actions added |
+| **[`VicinVro/backend`](https://github.com/VicinVro/backend)**<br/><sub>VicinVro/backend</sub> | [#7](https://github.com/VicinVro/backend/pull/7) Dev |
+| **[`VicinVro/backend`](https://github.com/VicinVro/backend)**<br/><sub>VicinVro/backend</sub> | [#6](https://github.com/VicinVro/backend/pull/6) Feature/location socket |
+| **[`VicinVro/backend`](https://github.com/VicinVro/backend)**<br/><sub>VicinVro/backend</sub> | [#3](https://github.com/VicinVro/backend/pull/3) Dev |
+| **[`VicinVro/backend`](https://github.com/VicinVro/backend)**<br/><sub>VicinVro/backend</sub> | [#2](https://github.com/VicinVro/backend/pull/2) onboarding controller complete |
+| **[`VicinVro/backend`](https://github.com/VicinVro/backend)**<br/><sub>VicinVro/backend</sub> | [#1](https://github.com/VicinVro/backend/pull/1) Auth flow function for local development |
 
 ### In review
 
@@ -246,6 +254,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
   <a href="https://github.com/TeamAmaze/AmazeFileManager"><img alt="TeamAmaze/AmazeFileManager" src="https://img.shields.io/badge/AmazeFileManager-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" /></a>
   <a href="https://github.com/The-OpenROAD-Project/OpenROAD"><img alt="The-OpenROAD-Project/OpenROAD" src="https://img.shields.io/badge/OpenROAD-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" /></a>
   <a href="https://github.com/The-OpenROAD-Project/OpenSTA"><img alt="The-OpenROAD-Project/OpenSTA" src="https://img.shields.io/badge/OpenSTA-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" /></a>
+  <a href="https://github.com/VicinVro/backend"><img alt="VicinVro/backend" src="https://img.shields.io/badge/backend-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" /></a>
   <a href="https://github.com/accordproject/concerto"><img alt="accordproject/concerto" src="https://img.shields.io/badge/concerto-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" /></a>
   <a href="https://github.com/ankidroid/Anki-Android"><img alt="ankidroid/Anki-Android" src="https://img.shields.io/badge/Anki--Android-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" /></a>
   <a href="https://github.com/arxlang/arx"><img alt="arxlang/arx" src="https://img.shields.io/badge/arx-0d1117?style=flat-square&logo=github&logoColor=white&labelColor=0d1117&color=30363d" /></a>
