@@ -33,8 +33,8 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 <!-- CONTRIB:START -->
 <p>
   <img src="https://img.shields.io/badge/pull_requests-169-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/merged-126-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/in_review-20-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/merged-127-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/in_review-19-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/projects-46-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" />
 </p>
 
@@ -153,6 +153,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 | **[`arxlang/arx`](https://github.com/arxlang/arx)**<br/><sub>Arx · compiler front-end (LLVM)</sub> | [#120](https://github.com/arxlang/arx/pull/120) fix(aix): lower ¬ to IRx's ! operator |
 | **[`ohcnetwork/care`](https://github.com/ohcnetwork/care)**<br/><sub>CARE · hospital & patient management (Django)</sub> | [#3770](https://github.com/ohcnetwork/care/pull/3770) Fix token numbers being reused after a token is deleted |
 | **[`neuroinformatics-unit/movement`](https://github.com/neuroinformatics-unit/movement)**<br/><sub>movement · animal pose-tracking analysis</sub> | [#1122](https://github.com/neuroinformatics-unit/movement/pull/1122) Round frame numbers when exporting VIA tracks with time in seconds |
+| **[`kubeflow/kale`](https://github.com/kubeflow/kale)**<br/><sub>Kubeflow Kale · notebooks → pipelines</sub> | [#976](https://github.com/kubeflow/kale/pull/976) fix(backend): keep and escape annotation/label values that contain ':' or quotes |
 | **[`JdeRobot/PerceptionMetrics`](https://github.com/JdeRobot/PerceptionMetrics)**<br/><sub>JdeRobot PerceptionMetrics · CV evaluation</sub> | [#643](https://github.com/JdeRobot/PerceptionMetrics/pull/643) Keep dots in sample names for YOLO and COCO datasets |
 | **[`fossasia/eventyay`](https://github.com/fossasia/eventyay)**<br/><sub>FOSSASIA eventyay · event ticketing</sub> | [#5913](https://github.com/fossasia/eventyay/pull/5913) fix(base): send the current usage fields from record_usage |
 | **[`CCExtractor/ccextractor`](https://github.com/CCExtractor/ccextractor)**<br/><sub>CCExtractor · subtitle extraction (C)</sub> | [#2356](https://github.com/CCExtractor/ccextractor/pull/2356) [FIX] Keep per-page teletext state when extracting multiple pages |
@@ -172,7 +173,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 ### In review
 
 <details>
-<summary><b>20 open pull requests across 18 projects</b> — click to expand</summary>
+<summary><b>19 open pull requests across 17 projects</b> — click to expand</summary>
 
 **[`dora-rs/dora-hub`](https://github.com/dora-rs/dora-hub)** · <sub>dora-rs · robotics dataflow nodes</sub>
 - [#90](https://github.com/dora-rs/dora-hub/pull/90) fix(dora-parquet-recorder): record string values instead of their offsets
@@ -196,9 +197,6 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 
 **[`helmholtz-analytics/heat`](https://github.com/helmholtz-analytics/heat)** · <sub>Heat · distributed tensors (Helmholtz)</sub>
 - [#2572](https://github.com/helmholtz-analytics/heat/pull/2572) Add array API compatible `cumulative_prod`
-
-**[`kubeflow/kale`](https://github.com/kubeflow/kale)** · <sub>Kubeflow Kale · notebooks → pipelines</sub>
-- [#976](https://github.com/kubeflow/kale/pull/976) fix(backend): keep and escape annotation/label values that contain ':' or quotes
 
 **[`meshery/meshery`](https://github.com/meshery/meshery)** · <sub>meshery/meshery</sub>
 - [#22184](https://github.com/meshery/meshery/pull/22184) [Server] Fix SanitizeFileName panic for names without extension
