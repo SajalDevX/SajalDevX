@@ -33,8 +33,8 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 <!-- CONTRIB:START -->
 <p>
   <img src="https://img.shields.io/badge/pull_requests-169-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/merged-127-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/in_review-19-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/merged-128-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/in_review-18-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/projects-46-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" />
 </p>
 
@@ -43,6 +43,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 | Project | Pull request |
 |:--|:--|
 | **[`sktime/skpro`](https://github.com/sktime/skpro)**<br/><sub>sktime skpro · probabilistic regression</sub> | [#1283](https://github.com/sktime/skpro/pull/1283) [BUG] fix `AUCalibration` comparing cdf ranks to row positions instead of cdf values to ranks |
+| **[`FlexMeasures/flexmeasures`](https://github.com/FlexMeasures/flexmeasures)**<br/><sub>FlexMeasures · energy flexibility platform</sub> | [#2927](https://github.com/FlexMeasures/flexmeasures/pull/2927) Delete all original data that resample-data resamples within a window |
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#698](https://github.com/traceopt-ai/traceml/pull/698) Scale GiB deltas in compare text to the unit that fits |
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#693](https://github.com/traceopt-ai/traceml/pull/693) Detect method calls on expressions in the code manifest |
 | **[`traceopt-ai/traceml`](https://github.com/traceopt-ai/traceml)**<br/><sub>TraceML · ML observability</sub> | [#679](https://github.com/traceopt-ai/traceml/pull/679) Expand ~ in logs_dir from traceml.yaml, env and --logs-dir= |
@@ -173,7 +174,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 ### In review
 
 <details>
-<summary><b>19 open pull requests across 17 projects</b> — click to expand</summary>
+<summary><b>18 open pull requests across 16 projects</b> — click to expand</summary>
 
 **[`dora-rs/dora-hub`](https://github.com/dora-rs/dora-hub)** · <sub>dora-rs · robotics dataflow nodes</sub>
 - [#90](https://github.com/dora-rs/dora-hub/pull/90) fix(dora-parquet-recorder): record string values instead of their offsets
@@ -188,9 +189,6 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 
 **[`CircuitVerse/cv-frontend-vue`](https://github.com/CircuitVerse/cv-frontend-vue)** · <sub>CircuitVerse · digital logic simulator (Vue)</sub>
 - [#1334](https://github.com/CircuitVerse/cv-frontend-vue/pull/1334) fix(vuesim): use 2 ** bitWidth for Stepper and RAM range limits
-
-**[`FlexMeasures/flexmeasures`](https://github.com/FlexMeasures/flexmeasures)** · <sub>FlexMeasures · energy flexibility platform</sub>
-- [#2927](https://github.com/FlexMeasures/flexmeasures/pull/2927) Delete all original data that resample-data resamples within a window
 
 **[`GAA-UAM/scikit-fda`](https://github.com/GAA-UAM/scikit-fda)** · <sub>scikit-fda · functional data analysis</sub>
 - [#729](https://github.com/GAA-UAM/scikit-fda/pull/729) Adjust domain range of vector valued and tensor bases in to_basis
