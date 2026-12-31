@@ -34,7 +34,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 <p>
   <img src="https://img.shields.io/badge/pull_requests-169-1f6feb?style=flat-square&labelColor=161b22&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/merged-128-8957e5?style=flat-square&labelColor=161b22&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/in_review-18-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/in_review-17-2da44e?style=flat-square&labelColor=161b22&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/projects-46-f78166?style=flat-square&labelColor=161b22&logo=opensourceinitiative&logoColor=white" />
 </p>
 
@@ -174,7 +174,7 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 ### In review
 
 <details>
-<summary><b>18 open pull requests across 16 projects</b> — click to expand</summary>
+<summary><b>17 open pull requests across 15 projects</b> — click to expand</summary>
 
 **[`dora-rs/dora-hub`](https://github.com/dora-rs/dora-hub)** · <sub>dora-rs · robotics dataflow nodes</sub>
 - [#90](https://github.com/dora-rs/dora-hub/pull/90) fix(dora-parquet-recorder): record string values instead of their offsets
@@ -198,9 +198,6 @@ I build mobile apps and the backends they lean on — Flutter and Compose on the
 
 **[`meshery/meshery`](https://github.com/meshery/meshery)** · <sub>meshery/meshery</sub>
 - [#22184](https://github.com/meshery/meshery/pull/22184) [Server] Fix SanitizeFileName panic for names without extension
-
-**[`neutralinojs/neutralinojs`](https://github.com/neutralinojs/neutralinojs)** · <sub>Neutralinojs · lightweight desktop apps</sub>
-- [#1851](https://github.com/neutralinojs/neutralinojs/pull/1851) Fix per-interface MAC addresses and schema in computer.getNetworkInterfaces
 
 **[`omegaup/omegaup`](https://github.com/omegaup/omegaup)** · <sub>omegaUp · competitive programming platform</sub>
 - [#10490](https://github.com/omegaup/omegaup/pull/10490) fix: show feedback gutter + button only when comments can be added
